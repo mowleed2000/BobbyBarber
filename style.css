@@ -1541,6 +1541,9 @@ select.form-input {
 }
 
 @media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
     .nav-links {
         position: fixed;
         top: 80px;
@@ -1577,6 +1580,43 @@ select.form-input {
     }
     .booking-wizard {
         padding: 0 24px 24px;
+    }
+    .service-item {
+        padding: 20px 16px;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 2.2rem !important;
+    }
+    .hero-btns {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+    .hero-btns .btn {
+        width: 100%;
+    }
+    .walk-ins-tag, .about-features {
+        justify-content: center;
+    }
+    .service-item {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px;
+        gap: 12px;
+    }
+    .service-title-row {
+        width: 100%;
+    }
+    .service-action {
+        width: 100%;
+        margin-top: 4px;
+    }
+    .service-action .btn {
+        width: 100%;
     }
 }
 
