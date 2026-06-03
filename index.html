@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boby Barber | Premium Family Barbershop in London</title>
+    <meta name="description" content="Experience premium male grooming at Boby Barber. Decades of master barbering experience. Haircuts, skin fades, hot towel shaves, and threading. Walk-ins welcome.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-gold">BOBY</span> BARBER
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Our Work</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button onclick="openBookingsModal()" class="btn-nav-bookings"><i class="fa-solid fa-calendar-check"></i> My Bookings</button></li>
+                <li><button onclick="openBookingModal()" class="btn-nav-cta"><i class="fa-solid fa-calendar-plus"></i> Book Now</button></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Split Layout) -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <span class="eyebrow"><i class="fa-solid fa-scissors"></i> Established 2007</span>
+                <h1>Master Barbering. <br><span class="gold-text">Decades of Style.</span></h1>
+                <p class="hero-tagline">Step into Boby Barber, London's premium family-run grooming spot. Specializing in flawless skin fades, sharp beard shaping, hot towel shaves, and face masks. Backed by decades of master barbering experience.</p>
+                <div class="hero-btns">
+                    <button onclick="openBookingModal()" class="btn btn-primary"><i class="fa-solid fa-calendar-plus"></i> Book Appointment</button>
+                    <a href="tel:07478712008" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call Now</a>
+                </div>
+                <div class="walk-ins-tag">
+                    <span class="badge"><i class="fa-solid fa-door-open"></i> Walk-ins Welcome</span>
+                    <span class="badge"><i class="fa-solid fa-award"></i> Family Business</span>
+                    <span class="badge"><i class="fa-solid fa-star"></i> 5.0 Google Rating</span>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal">
+                <div class="hero-image-frame">
+                    <img src="Bobby Barber exterior.webp" alt="Boby Barber Storefront" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container trust-grid">
+            <div class="trust-item">
+                <i class="fa-solid fa-star"></i>
+                <span>5.0 Star Google Rating</span>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-comments"></i>
+                <span>228 Verified Reviews</span>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-clock"></i>
+                <span>Open 6 Days a Week</span>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Premium Barbering</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images reveal">
+                    <div class="about-image-main">
+                        <img src="Bobby Barber interior.jpg" alt="Boby Barber Interior Styling Station" class="img-fit">
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2>Family-Run <br><span class="gold-text">Master Grooming</span></h2>
+                    <p>Boby Barber is a dedicated family business providing premium male grooming in London. With decades of professional experience, we take pride in delivering a clean, tailored finish for every client. From sharp razor lineups and seamless skin fades to master beard shapes and refreshing hot towel steams, we make sure you look and feel your absolute best.</p>
+                    <p>Our barbers are patient, detail-oriented professionals who listen to exactly what you ask for. We provide a solid, clean finish every single time. Visit us today to experience the master grooming difference.</p>
+                    <div class="about-features">
+                        <div class="feature-badge">
+                            <i class="fa-solid fa-chair"></i>
+                            <span>Comfortable Styling</span>
+                        </div>
+                        <div class="feature-badge">
+                            <i class="fa-solid fa-mug-hot"></i>
+                            <span>Relaxing Atmosphere</span>
+                        </div>
+                        <div class="feature-badge">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Premium Haircare</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle">Menu & Pricing</span>
+                <h2>Services & Pricing</h2>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div class="services-tabs text-center reveal">
+                <button class="tab-btn active" onclick="filterServices('all')">All Services</button>
+                <button class="tab-btn" onclick="filterServices('cuts')">Cuts & Fades</button>
+                <button class="tab-btn" onclick="filterServices('beard')">Beards & Shaves</button>
+                <button class="tab-btn" onclick="filterServices('colour')">Colouring</button>
+                <button class="tab-btn" onclick="filterServices('packages')">Packages</button>
+                <button class="tab-btn" onclick="filterServices('other')">Other Treatments</button>
+            </div>
+
+            <div class="services-container reveal" id="servicesList">
+                <!-- Services will be injected here by JS, keeping them in data structures for the booking system -->
+            </div>
+            
+            <div class="services-info text-center reveal">
+                <p><i class="fa-solid fa-circle-info"></i> All cuts include styling recommendations. Select a service above to book online instantly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Portfolio Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle">Our Work</span>
+                <h2>Haircut Gallery</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="gallery-grid reveal">
+                <div class="gallery-item" onclick="openLightbox(0)">
+                    <div class="gallery-img-container">
+                        <img src="Bobby Barber example 1.jpg" alt="Precision Skin Fade Cut" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <span class="gallery-label">Skin Fade</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(1)">
+                    <div class="gallery-img-container">
+                        <img src="Bobby Barber example 2.jpg" alt="Sharp Haircut and Style" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <span class="gallery-label">Haircut & Style</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(2)">
+                    <div class="gallery-img-container">
+                        <img src="Bobby Barber example 3.jpg" alt="Textured Haircut Detail" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <span class="gallery-label">Textured Cut</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(3)">
+                    <div class="gallery-img-container">
+                        <img src="Bobby Barber example 4.jpg" alt="Clean Side Fade and Style" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <span class="gallery-label">Clean Fade</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(4)">
+                    <div class="gallery-img-container">
+                        <img src="Bobby Barber example 5.jpg" alt="Smooth Taper Fade and Scissor Cut" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <span class="gallery-label">Taper Fade</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox(5)">
+                    <div class="gallery-img-container">
+                        <img src="Bobby Barber example 6.jpg" alt="Mid Skin Fade Style" class="gallery-img">
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                        <span class="gallery-label">Mid Fade</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-subtitle">Reviews</span>
+                <h2>Client Feedback</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="testimonials-grid reveal">
+                <!-- Review 1 -->
+                <div class="testimonial-card">
+                    <span class="quote-mark"><i class="fa-solid fa-quote-left"></i></span>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Loved my experience at Bobby barber. Bobby was skilled, friendly, and gave me exactly what I asked for. Prices were reasonable, and the shop was spotless. 😊 💇‍♂️"</p>
+                    <h4 class="reviewer-name">Ion Constantin Tudor</h4>
+                    <span class="reviewer-verified"><i class="fa-solid fa-circle-check"></i> Verified Google Review</span>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="testimonial-card">
+                    <span class="quote-mark"><i class="fa-solid fa-quote-left"></i></span>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Simply the best is the easiest way to say it, great new location the atmosphere is so relaxing and chilled, boby knows everyones hair cut and and knows mine better than I do! An amazing guy so respectful and kind to everyone he meets and talks to I'm always recommending him to people I know because he is the best around compared to the other western area barbers."</p>
+                    <h4 class="reviewer-name">Reece Scanlon</h4>
+                    <span class="reviewer-verified"><i class="fa-solid fa-circle-check"></i> Verified Google Review</span>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="testimonial-card">
+                    <span class="quote-mark"><i class="fa-solid fa-quote-left"></i></span>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text">"Hands down the best haircut I’ve ever gotten. Boby really knows what he’s doing—super precise, clean, and exactly the style I wanted. On top of that, he was friendly and made the whole experience relaxed and easy. You can tell he takes pride in his work. I’ll definitely be coming back. Highly recommend!"</p>
+                    <h4 class="reviewer-name">K1</h4>
+                    <span class="reviewer-verified"><i class="fa-solid fa-circle-check"></i> Verified Google Review</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="hours-section" id="hours">
+        <div class="container">
+            <div class="hours-grid">
+                <div class="hours-content reveal">
+                    <span class="section-subtitle">Availability</span>
+                    <h2>Opening Hours</h2>
+                    <p>We are open 6 days a week, ready to deliver top-tier haircut and beard grooming services. No appointment? Walk in anytime during our business hours, and our team will get you looking sharp.</p>
+                    <div class="hours-badge">
+                        <i class="fa-solid fa-scissors"></i>
+                        <span>CLOSED SUNDAYS</span>
+                    </div>
+                </div>
+                <div class="hours-table-wrapper reveal">
+                    <table class="hours-table">
+                        <tbody>
+                            <tr>
+                                <td>Monday</td>
+                                <td class="time">9:30 am – 6:30 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Tuesday</td>
+                                <td class="time">9:30 am – 6:30 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Wednesday</td>
+                                <td class="time">9:00 am – 5:00 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Thursday</td>
+                                <td class="time">9:30 am – 6:30 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Friday</td>
+                                <td class="time">9:30 am – 6:30 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Saturday</td>
+                                <td class="time">9:00 am – 6:00 pm</td>
+                            </tr>
+                            <tr>
+                                <td>Sunday</td>
+                                <td class="time closed">Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2>Find Boby Barber</h2>
+                    <p>Conveniently located on Oakleigh Road North. Tap to call or browse our location details below.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Our Address</h4>
+                                <p>257 Oakleigh Rd N, London N20 0DG</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p><a href="tel:07478712008" class="contact-link">07478 712008</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p><a href="https://www.instagram.com/bobybarber2020/" target="_blank" class="contact-link">@bobybarber2020</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-cta-wrapper">
+                        <button onclick="openBookingModal()" class="btn btn-primary"><i class="fa-solid fa-calendar-plus"></i> Book Your Appointment Online</button>
+                    </div>
+                </div>
+                
+                <div class="contact-map reveal">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Boby%20Barber,%20257%20Oakleigh%20Rd%20N,%20London%20N20%200DG&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0; border-radius: 16px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#" class="footer-logo"><span class="logo-gold">BOBY</span> BARBER</a>
+                <p class="footer-desc">London's premier destination for sharp fades, luxury shaves, and top-tier family grooming. Visit us today.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Boby Barber. All rights reserved.</p>
+                <p class="agency-credit">Website by CollabCreate Marketing &mdash; <a href="https://collabcreatemarketing.com" target="_blank">collabcreatemarketing.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Native Booking Modal -->
+    <div id="bookingModal" class="booking-modal">
+        <div class="booking-modal-overlay" onclick="closeBookingModal()"></div>
+        <div class="booking-modal-content">
+            <button class="booking-modal-close" onclick="closeBookingModal()">&times;</button>
+            <div class="booking-modal-header">
+                <h3>Book Appointment</h3>
+                <p>Confirm your service, select a date and time slot within the next 7 days.</p>
+            </div>
+            
+            <!-- Booking Wizard -->
+            <div class="booking-wizard">
+                <!-- Step 1: Service Selection -->
+                <div class="booking-step active" id="bookingStep1">
+                    <h4 class="step-title">1. Select Service</h4>
+                    <div class="form-group">
+                        <select id="bookingServiceSelect" class="form-input" onchange="onBookingServiceChange()">
+                            <!-- Services dynamically populated -->
+                        </select>
+                    </div>
+                    <div class="booking-service-summary" id="selectedServiceSummary">
+                        <!-- Summary of selected service -->
+                    </div>
+                    <button class="btn btn-primary btn-block" onclick="goToStep(2)">Continue to Date & Time</button>
+                </div>
+
+                <!-- Step 2: Date and Time selection -->
+                <div class="booking-step" id="bookingStep2">
+                    <button class="btn-back" onclick="goToStep(1)"><i class="fa-solid fa-arrow-left"></i> Change Service</button>
+                    <h4 class="step-title">2. Select Date</h4>
+                    <div class="date-scroll" id="bookingDateGrid">
+                        <!-- Date cards dynamically injected -->
+                    </div>
+
+                    <h4 class="step-title" style="margin-top:24px;">3. Select Time Slot</h4>
+                    <div class="time-grid" id="bookingTimeGrid">
+                        <!-- Time slots dynamically injected -->
+                    </div>
+
+                    <button class="btn btn-primary btn-block" id="btnContinueToDetails" onclick="goToStep(3)" style="margin-top:24px;" disabled>Continue</button>
+                </div>
+
+                <!-- Step 3: Contact Details -->
+                <div class="booking-step" id="bookingStep3">
+                    <button class="btn-back" onclick="goToStep(2)"><i class="fa-solid fa-arrow-left"></i> Change Date & Time</button>
+                    <h4 class="step-title">4. Your Details</h4>
+                    <form id="bookingDetailsForm" onsubmit="submitBooking(event)">
+                        <div class="form-group">
+                            <label class="form-label" for="bookingName">Full Name</label>
+                            <input type="text" id="bookingName" class="form-input" placeholder="e.g. John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="bookingPhone">Phone Number</label>
+                            <input type="tel" id="bookingPhone" class="form-input" placeholder="e.g. 07123 456789" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="bookingNotes">Special Notes (Optional)</label>
+                            <textarea id="bookingNotes" class="form-input" placeholder="e.g. Preferred styling details..." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Appointment</button>
+                    </form>
+                </div>
+
+                <!-- Step 4: Success confirmation -->
+                <div class="booking-step text-center" id="bookingStep4">
+                    <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>Appointment Booked!</h3>
+                    <p class="success-desc">We look forward to seeing you. A confirmation reminder is saved below.</p>
+                    
+                    <div class="confirmation-card" id="confirmationCard">
+                        <!-- Confirmed details -->
+                    </div>
+
+                    <button class="btn btn-outline btn-block" onclick="closeBookingModal()" style="margin-top:20px;">Close Window</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Manage Bookings Modal -->
+    <div id="bookingsModal" class="booking-modal">
+        <div class="booking-modal-overlay" onclick="closeBookingsModal()"></div>
+        <div class="booking-modal-content" style="max-width: 500px;">
+            <button class="booking-modal-close" onclick="closeBookingsModal()">&times;</button>
+            <div class="booking-modal-header">
+                <h3>My Bookings</h3>
+                <p>Manage your upcoming appointments at Boby Barber.</p>
+            </div>
+            
+            <div id="bookingsListContainer" class="bookings-list-container">
+                <!-- Bookings list dynamically loaded -->
+            </div>
+            
+            <button class="btn btn-outline btn-block" onclick="closeBookingsModal()" style="margin-top:20px;">Close Window</button>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="" alt="Enlarged cut detail">
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- JavaScript code -->
+    <script>
+        // Services Database
+        const services = [
+            { id: "skin-fade-wash", name: "Skin Fade With Wash&Style", price: "£23.00", duration: "20min", category: "cuts", desc: "Includes precise skin fade with clippers and foil shavers, followed by a scalp wash and product styling." },
+            { id: "haircut-wash", name: "Hair cut With Wash& Style", price: "£23.00", duration: "20min", category: "cuts", desc: "Standard scissor and clipper haircut tailored to your style, completed with a premium wash and dry finish." },
+            { id: "student-cut", name: "Students hair cut", price: "£20.00", duration: "20min", category: "cuts", desc: "Discounted master haircut service for active students. Valid ID may be requested." },
+            { id: "beard-shaping-towel", name: "Beard Shaping With Hot Towel", price: "£17.00", duration: "30min", category: "beard", desc: "Full beard outline shaping, razor line definition, finished with conditioning oil and a soothing hot towel." },
+            { id: "beard-shave-steam", name: "Beard Shave with Hot Towel stem", price: "£20.00", duration: "20min", category: "beard", desc: "Smooth clean shave utilizing a traditional straight razor, steaming system, and a warm towel refresh." },
+            { id: "beard-trim-1", name: "Beard Trimming 1 number all over", price: "£13.00", duration: "15min", category: "beard", desc: "Quick single guard clipper beard trim all over with neck lining." },
+            { id: "head-shave-towel", name: "Head Shave With Wash and Hot Towel", price: "£20.00", duration: "20min", category: "beard", desc: "Traditional clean straight razor scalp shave, wash, and comforting hot towel treatment." },
+            { id: "full-package", name: "Hair & Beard Ultimate Package", price: "£55.00", duration: "55min", category: "packages", desc: "The works: Haircut, beard trim, wash, conditioning face mask, hot towel, plus nose and ear wax clearing." },
+            { id: "kids-cut-wash", name: "Kids haircut with Wash& Style", price: "£17.00", duration: "20min", category: "cuts", desc: "A clean haircut for children with gentle wash and hair styling styling." },
+            { id: "kids-skin-fade", name: "Kids Skin Fade With Wash& Style", price: "£20.00", duration: "20min", category: "cuts", desc: "Premium sharp skin fade for children, with hair wash and product styling." },
+            { id: "ear-nose-wax", name: "Ear and Nose Wax", price: "£8.00", duration: "10min", category: "other", desc: "Quick and clean extraction of nose and ear hair using premium hot wax." },
+            { id: "face-cleaning", name: "Face Cleaning (Steaming & Mask & Towel)", price: "£20.00", duration: "20min", category: "other", desc: "Deep pore cleaning with active steamer, charcoal mask application, and warm towel wipe down." },
+            { id: "hair-colour", name: "Hair Colour (Dark Brown / Black) with Wash", price: "£20.00", duration: "20min", category: "colour", desc: "Quality grey blending or full hair colouring with wash and finish." },
+            { id: "beard-colour", name: "Beard Colour (Dark Brown / Black) with Wash", price: "£15.00", duration: "20min", category: "colour", desc: "Professional beard colouring to fill patches and restore deep dark brown or black shade." },
+            { id: "hair-beard-colour", name: "Hair & Beard Colour Combo with Wash", price: "£25.00", duration: "30min", category: "colour", desc: "Combined hair and beard colouring package with styling wash." },
+            { id: "threading", name: "Threading", price: "£10.00", duration: "15min", category: "other", desc: "Eyebrow or cheek threading detail for a clean, symmetrical facial appearance." },
+            { id: "haircut-1-number", name: "Hair cut 1 number all over", price: "£17.00", duration: "20min", category: "cuts", desc: "Symmetrical clipper haircut using one uniform guard size all over the head." },
+            { id: "senior-cut", name: "Over 66 years old Discounted Cut", price: "£17.00", duration: "20min", category: "cuts", desc: "Traditional professional dry or wet haircut for our senior customers aged 66 and above." }
+        ];
+
+        // Load Services List on Home Page
+        function renderServices(categoryFilter = 'all') {
+            const list = document.getElementById('servicesList');
+            list.innerHTML = '';
+            
+            const filtered = categoryFilter === 'all' ? services : services.filter(s => s.category === categoryFilter);
+            
+            // Render in 2 columns
+            const col1 = document.createElement('div');
+            col1.className = 'services-col';
+            const col2 = document.createElement('div');
+            col2.className = 'services-col';
+            
+            filtered.forEach((service, index) => {
+                const item = document.createElement('div');
+                item.className = 'service-item';
+                item.innerHTML = `
+                    <div class="service-details">
+                        <div class="service-title-row">
+                            <h4 class="service-name-text">${service.name}</h4>
+                            <span class="service-price-val">${service.price}</span>
+                        </div>
+                        <p class="service-desc-text">${service.desc}</p>
+                        <div class="service-meta">
+                            <span class="meta-time"><i class="fa-regular fa-clock"></i> ${service.duration}</span>
+                        </div>
+                    </div>
+                    <div class="service-action">
+                        <button onclick="startBooking('${service.id}')" class="btn btn-outline btn-sm"><i class="fa-solid fa-calendar-plus"></i> Book Now</button>
+                    </div>
+                `;
+                
+                if (index % 2 === 0) {
+                    col1.appendChild(item);
+                } else {
+                    col2.appendChild(item);
+                }
+            });
+            
+            list.appendChild(col1);
+            if (filtered.length > 1) {
+                list.appendChild(col2);
+            }
+        }
+
+        // Tab Filtering
+        function filterServices(category) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            renderServices(category);
+        }
+
+        // Initialize Home Services List
+        renderServices('all');
+
+        // Populate Booking Select Dropdown
+        const selectEl = document.getElementById('bookingServiceSelect');
+        services.forEach(service => {
+            const opt = document.createElement('option');
+            opt.value = service.id;
+            opt.textContent = `${service.name} (${service.price})`;
+            selectEl.appendChild(opt);
+        });
+
+        // Booking system state variables
+        let bookingState = {
+            serviceId: '',
+            date: '', // e.g. "2026-06-03"
+            time: '', // e.g. "10:30"
+        };
+
+        // Open/Close Modals
+        function openBookingModal() {
+            document.getElementById('bookingModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            // Set default service if empty
+            if (!bookingState.serviceId) {
+                bookingState.serviceId = services[0].id;
+                document.getElementById('bookingServiceSelect').value = services[0].id;
+            }
+            onBookingServiceChange();
+            goToStep(1);
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function openBookingsModal() {
+            document.getElementById('bookingsModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+            loadSavedBookings();
+        }
+
+        function closeBookingsModal() {
+            document.getElementById('bookingsModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Start booking with pre-selected service
+        function startBooking(serviceId) {
+            bookingState.serviceId = serviceId;
+            document.getElementById('bookingServiceSelect').value = serviceId;
+            onBookingServiceChange();
+            openBookingModal();
+            goToStep(2); // Jump directly to Date selection as service is pre-filled!
+        }
+
+        function onBookingServiceChange() {
+            bookingState.serviceId = document.getElementById('bookingServiceSelect').value;
+            const service = services.find(s => s.id === bookingState.serviceId);
+            
+            const summary = document.getElementById('selectedServiceSummary');
+            summary.innerHTML = `
+                <div class="summary-card">
+                    <h5>Selected Service Details:</h5>
+                    <p class="summary-name">${service.name}</p>
+                    <div class="summary-meta-row">
+                        <span><i class="fa-regular fa-clock"></i> ${service.duration}</span>
+                        <span class="price-hl">${service.price}</span>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Multi-step Wizard Navigation
+        function goToStep(stepNum) {
+            document.querySelectorAll('.booking-step').forEach(step => step.classList.remove('active'));
+            document.getElementById(`bookingStep${stepNum}`).classList.add('active');
+
+            if (stepNum === 2) {
+                renderDateCards();
+                renderTimeSlots();
+            }
+        }
+
+        // Helper to format Date
+        const weekdayNames = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+        const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+        // Render 7-day Date Cards
+        function renderDateCards() {
+            const dateGrid = document.getElementById('bookingDateGrid');
+            dateGrid.innerHTML = '';
+            
+            // Set base date relative to server time: June 3, 2026
+            const baseDate = new Date(2026, 5, 3, 10, 50, 0); // Month is 0-indexed (5 = June)
+
+            for (let i = 0; i < 7; i++) {
+                const d = new Date(baseDate);
+                d.setDate(baseDate.getDate() + i);
+                
+                const yyyy = d.getFullYear();
+                const mm = String(d.getMonth() + 1).padStart(2, '0');
+                const dd = String(d.getDate()).padStart(2, '0');
+                const dateStr = `${yyyy}-${mm}-${dd}`;
+                
+                const isSunday = d.getDay() === 0;
+                const isSelected = bookingState.date === dateStr;
+                
+                const dateCard = document.createElement('div');
+                dateCard.className = `date-card ${isSunday ? 'disabled' : ''} ${isSelected ? 'active' : ''}`;
+                
+                if (!isSunday) {
+                    dateCard.onclick = () => selectDate(dateStr);
+                }
+                
+                dateCard.innerHTML = `
+                    <span class="date-wday">${weekdayNames[d.getDay()]}</span>
+                    <span class="date-num">${d.getDate()}</span>
+                    <span class="date-month">${monthNames[d.getMonth()]}</span>
+                    ${isSunday ? '<span class="closed-label">Closed</span>' : ''}
+                `;
+                
+                dateGrid.appendChild(dateCard);
+            }
+        }
+
+        function selectDate(dateStr) {
+            bookingState.date = dateStr;
+            bookingState.time = ''; // Reset selected time
+            document.getElementById('btnContinueToDetails').disabled = true;
+            renderDateCards();
+            renderTimeSlots();
+        }
+
+        // Render Time Slots Grid based on selected Date
+        function renderTimeSlots() {
+            const timeGrid = document.getElementById('bookingTimeGrid');
+            timeGrid.innerHTML = '';
+            
+            if (!bookingState.date) {
+                timeGrid.innerHTML = '<p class="time-prompt">Please select a date first to view available time slots.</p>';
+                return;
+            }
+            
+            // Extract weekday from date string
+            const selectedDateObj = new Date(bookingState.date);
+            const wday = selectedDateObj.getDay(); // 0 = Sunday, 1 = Monday, etc.
+            
+            // Define business limits for selected day
+            let openTime = 9.5; // default 9:30 AM
+            let closeTime = 18.5; // default 6:30 PM
+            
+            if (wday === 3) { // Wednesday: 9:00 AM - 5:00 PM
+                openTime = 9.0;
+                closeTime = 17.0;
+            } else if (wday === 6) { // Saturday: 9:00 AM - 6:00 PM
+                openTime = 9.0;
+                closeTime = 18.0;
+            } else if (wday === 0) { // Sunday (Closed)
+                timeGrid.innerHTML = '<p class="time-prompt text-center closed-day-msg"><i class="fa-solid fa-door-closed"></i> We are closed on Sundays. Please choose another date.</p>';
+                return;
+            }
+            
+            // Generate list of 30-min slots from 9:00 AM to 7:00 PM (19:00) as requested by user
+            // We will gray out slots that are outside the store hours for realism, but let users select slots within active hours
+            const slots = [];
+            for (let hour = 9; hour <= 19; hour += 0.5) {
+                slots.push(hour);
+            }
+            
+            slots.forEach(hour => {
+                const hourPart = Math.floor(hour);
+                const minPart = (hour % 1 === 0) ? '00' : '30';
+                const timeStr = `${String(hourPart).padStart(2, '0')}:${minPart}`;
+                
+                const isWithinHours = (hour >= openTime && hour < closeTime);
+                const isSelected = bookingState.time === timeStr;
+                
+                const timeSlot = document.createElement('div');
+                timeSlot.className = `time-slot ${!isWithinHours ? 'unavailable' : ''} ${isSelected ? 'active' : ''}`;
+                
+                if (isWithinHours) {
+                    timeSlot.onclick = () => selectTime(timeStr);
+                    timeSlot.textContent = timeStr;
+                } else {
+                    timeSlot.textContent = `${timeStr} (Closed)`;
+                }
+                
+                timeGrid.appendChild(timeSlot);
+            });
+        }
+
+        function selectTime(timeStr) {
+            bookingState.time = timeStr;
+            document.getElementById('btnContinueToDetails').disabled = false;
+            renderTimeSlots();
+        }
+
+        // Submit Booking and save to LocalStorage
+        function submitBooking(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('bookingName').value;
+            const phone = document.getElementById('bookingPhone').value;
+            const notes = document.getElementById('bookingNotes').value;
+            
+            const service = services.find(s => s.id === bookingState.serviceId);
+            
+            // Create booking object
+            const booking = {
+                id: 'booking_' + Date.now(),
+                serviceName: service.name,
+                price: service.price,
+                duration: service.duration,
+                date: bookingState.date,
+                time: bookingState.time,
+                clientName: name,
+                clientPhone: phone,
+                notes: notes,
+                bookingTimestamp: new Date().toISOString()
+            };
+            
+            // Save to localStorage
+            const savedBookings = JSON.parse(localStorage.getItem('boby_bookings') || '[]');
+            savedBookings.push(booking);
+            localStorage.setItem('boby_bookings', JSON.stringify(savedBookings));
+            
+            // Format Display Date for Success Confirmation Card
+            const dateObj = new Date(booking.date);
+            const formattedDate = `${weekdayNames[dateObj.getDay()]}, ${dateObj.getDate()} ${monthNames[dateObj.getMonth()]} ${dateObj.getFullYear()}`;
+            
+            const confirmationCard = document.getElementById('confirmationCard');
+            confirmationCard.innerHTML = `
+                <div class="confirm-detail-row">
+                    <span class="confirm-lbl">Service:</span>
+                    <span class="confirm-val">${booking.serviceName}</span>
+                </div>
+                <div class="confirm-detail-row">
+                    <span class="confirm-lbl">Date:</span>
+                    <span class="confirm-val">${formattedDate}</span>
+                </div>
+                <div class="confirm-detail-row">
+                    <span class="confirm-lbl">Time Slot:</span>
+                    <span class="confirm-val highlight-val">${booking.time}</span>
+                </div>
+                <div class="confirm-detail-row">
+                    <span class="confirm-lbl">Client:</span>
+                    <span class="confirm-val">${booking.clientName}</span>
+                </div>
+                <div class="confirm-detail-row">
+                    <span class="confirm-lbl">Contact:</span>
+                    <span class="confirm-val">${booking.clientPhone}</span>
+                </div>
+                <div class="confirm-detail-row">
+                    <span class="confirm-lbl">Barbershop:</span>
+                    <span class="confirm-val">257 Oakleigh Rd N, London N20 0DG</span>
+                </div>
+            `;
+            
+            // Reset Form and State
+            document.getElementById('bookingDetailsForm').reset();
+            bookingState = { serviceId: '', date: '', time: '' };
+            
+            // Go to Success Step
+            goToStep(4);
+        }
+
+        // Load Saved Bookings from LocalStorage
+        function loadSavedBookings() {
+            const container = document.getElementById('bookingsListContainer');
+            container.innerHTML = '';
+            
+            const savedBookings = JSON.parse(localStorage.getItem('boby_bookings') || '[]');
+            
+            if (savedBookings.length === 0) {
+                container.innerHTML = `
+                    <div class="no-bookings text-center">
+                        <i class="fa-solid fa-calendar-xmark"></i>
+                        <p>No upcoming appointments found. Click "Book Now" to schedule one!</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            // Sort bookings by date and time
+            savedBookings.sort((a, b) => {
+                const dateCompare = a.date.localeCompare(b.date);
+                if (dateCompare !== 0) return dateCompare;
+                return a.time.localeCompare(b.time);
+            });
+            
+            savedBookings.forEach(booking => {
+                const dateObj = new Date(booking.date);
+                const formattedDate = `${weekdayNames[dateObj.getDay()]}, ${dateObj.getDate()} ${monthNames[dateObj.getMonth()]} ${dateObj.getFullYear()}`;
+                
+                const card = document.createElement('div');
+                card.className = 'saved-booking-card';
+                card.innerHTML = `
+                    <div class="booking-card-header">
+                        <h5>${booking.serviceName}</h5>
+                        <span class="booking-card-price">${booking.price}</span>
+                    </div>
+                    <div class="booking-card-body">
+                        <p><i class="fa-regular fa-calendar"></i> ${formattedDate}</p>
+                        <p><i class="fa-regular fa-clock"></i> ${booking.time} (${booking.duration})</p>
+                        <p><i class="fa-regular fa-user"></i> Guest: ${booking.clientName}</p>
+                    </div>
+                    <div class="booking-card-actions">
+                        <button onclick="cancelBooking('${booking.id}')" class="btn-cancel"><i class="fa-regular fa-trash-can"></i> Cancel Appointment</button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Cancel Appointment
+        function cancelBooking(id) {
+            if (confirm("Are you sure you want to cancel this appointment?")) {
+                let savedBookings = JSON.parse(localStorage.getItem('boby_bookings') || '[]');
+                savedBookings = savedBookings.filter(b => b.id !== id);
+                localStorage.setItem('boby_bookings', JSON.stringify(savedBookings));
+                loadSavedBookings();
+            }
+        }
+
+        // Mobile Navigation Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-xmark');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-xmark');
+            });
+        });
+
+        // Scroll Reveal Animation (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: "0px 0px -40px 0px"
+        });
+        
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Lightbox Gallery Setup
+        const galleryImages = [
+            { src: 'Bobby Barber example 1.jpg', title: 'Precision Skin Fade' },
+            { src: 'Bobby Barber example 2.jpg', title: 'Haircut & Style' },
+            { src: 'Bobby Barber example 3.jpg', title: 'Textured Cut' },
+            { src: 'Bobby Barber example 4.jpg', title: 'Clean Fade' },
+            { src: 'Bobby Barber example 5.jpg', title: 'Taper Fade' },
+            { src: 'Bobby Barber example 6.jpg', title: 'Mid Fade' }
+        ];
+
+        function openLightbox(index) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            const caption = document.getElementById('lightbox-caption');
+            
+            img.src = galleryImages[index].src;
+            caption.innerHTML = galleryImages[index].title;
+            lightbox.classList.add('active');
+            
+            // Prevent body scroll when lightbox is open
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            
+            // Re-enable body scroll
+            document.body.style.overflow = '';
+        }
+    </script>
+</body>
+</html>
